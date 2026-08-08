@@ -1,0 +1,4 @@
+OrderNo|OrderLineNumbr|Productno|ProductName|ProductDetails|ProductPrice|ProductColor|ProductSize|CustomerNo|CustomerName|CustomerAddress
+3001|1|P001|Laptop|Dell Inspiron|750|Black|15inch|C001|John Doe|123 Main St
+3002|2|P002|Mouse|Wireless Mouse|25|Black|Standard|C001|John Doe|123 Main St
+3003|1|P003|Keyboard|Mechanical Keyboard|100|White|Full|C002|Jane Smith|456 Oak St

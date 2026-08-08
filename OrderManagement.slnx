@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="OrderManagement.API/OrderManagement.API.csproj" />
+  <Project Path="OrderManagement.Client/OrderManagement.Client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="OrderManagement.Data/OrderManagement.Data.csproj" />
+  <Project Path="OrderManagement.Tests/OrderManagement.Tests.csproj" />
+</Solution>

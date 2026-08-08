@@ -1,0 +1,4 @@
+Create an Order management project with .net core, use clean architecture and read 3 csv files, csv files are having raw data for order details, product details and customer details in scattered manner, we need normalize the data and bind it to the react js UI and show all order data as well as search by id. 
+Add unit test cases and validations if csv file is invalid or some required fiels are missing in csv or data type is mismatch etc. add some custom validations too based on the possibilities for csv data. 
+
+Provide a step by step guide for implementing this entire application. 
